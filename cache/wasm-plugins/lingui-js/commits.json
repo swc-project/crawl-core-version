@@ -1,5 +1,5 @@
 {
-  "commit": "aa21c44c932e79da08fb3b2f85e5f27feba2973d",
+  "commit": "0567c8503edcc1ee531a7b74f7f43ff3a47a5831",
   "packageVersions": {
     "@lingui/swc-plugin": {
       "0.1.0": "bb001fbd277172328b36d07edd2061faac49a024",
@@ -59,7 +59,8 @@
       "6.5.1": "a7075a438d117854cee55c81111e2249976ef1f5",
       "6.6.0": "7ce37df7901a438bba39170962eb1954b9b13cae",
       "6.7.0": "8c46602fac8ccd1e278443c13ed8974447d0fe9a",
-      "6.7.1": "b9735d3bb7ebebccbf1af3b2719b383ac75aa28c"
+      "6.7.1": "b9735d3bb7ebebccbf1af3b2719b383ac75aa28c",
+      "6.8.0": "0567c8503edcc1ee531a7b74f7f43ff3a47a5831"
     }
   }
 }
