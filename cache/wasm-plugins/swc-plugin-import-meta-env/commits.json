@@ -1,5 +1,5 @@
 {
-  "commit": "fbd304240503847cfd469570e7b0bc4dbe9229ed",
+  "commit": "6d91f7bb24bafa8410366486024ea3f4a8482c2b",
   "packageVersions": {
     "swc-plugin-import-meta-env": {
       "0.1.1": "677d3e80847d394966777466a01bf9461ab96630",
@@ -126,7 +126,8 @@
       "1.16.18": "1d5dcdb0b09415ab47eca97885af7506f7d36950",
       "1.16.20": "82e23a6944c216908e125234d1cdadfd7cbb60df",
       "1.16.22": "9b625883e49e1436c553603b3b2a96b47e8d282c",
-      "1.16.30": "9e43d4e7cca209a2c019c99d67383e43a03078e6"
+      "1.16.30": "9e43d4e7cca209a2c019c99d67383e43a03078e6",
+      "1.16.31": "b2e2b51c192a3ff1b0d3d64567527b9b79bbb10b"
     }
   }
 }
